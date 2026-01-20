@@ -1,8 +1,8 @@
 class Prs < Formula
   desc "Secure, fast & convenient password manager CLI with GPG & git sync"
   homepage "https://timvisee.com/projects/prs"
-  url "https://github.com/timvisee/prs/archive/refs/tags/v0.5.6.tar.gz"
-  sha256 "b848e6097444b56c41aba1e489dfb94e2b2695c09cf2b583b9b0bea2e771e292"
+  url "https://github.com/timvisee/prs/archive/refs/tags/v0.5.7.tar.gz"
+  sha256 "8505d8dc0bacd13cef65f1f17c90e11a762e745dcd5f51a85bc4d2ada810715b"
   license "GPL-3.0-only"
 
   bottle do
