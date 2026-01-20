@@ -1,8 +1,8 @@
 class HarborCli < Formula
   desc "CLI for Harbor container registry"
   homepage "https://github.com/goharbor/harbor-cli"
-  url "https://github.com/goharbor/harbor-cli/archive/refs/tags/v0.0.15.tar.gz"
-  sha256 "f7323306672e4b1cf88152e6293e95faa42a410d8cbf1bec7b2adb0d27994101"
+  url "https://github.com/goharbor/harbor-cli/archive/refs/tags/v0.0.16.tar.gz"
+  sha256 "3396b37706d2e4f497ea5050c351de521675407e75d38e7b25382f741e25a427"
   license "Apache-2.0"
   head "https://github.com/goharbor/harbor-cli.git", branch: "main"
 
